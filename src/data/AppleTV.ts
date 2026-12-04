@@ -383,7 +383,7 @@ export default [
     image: BadMonkey,
     isShow: true,
     episodes: 20,
-    episodesComplete: 10,
+    episodesComplete: 11,
     length: "2 Seasons",
   },
   {
@@ -392,7 +392,7 @@ export default [
     image: Stick,
     isShow: true,
     episodes: 20,
-    episodesComplete: 15,
+    episodesComplete: 16,
     length: "2 Seasons",
   },
   {
@@ -559,7 +559,7 @@ export default [
     image: CriminalRecord,
     isShow: true,
     episodes: 16,
-    episodesComplete: 4,
+    episodesComplete: 16,
     length: "2 Seasons",
   },
   {
@@ -917,7 +917,7 @@ export default [
     image: Acapulco,
     isShow: true,
     episodes: 40,
-    episodesComplete: 9,
+    episodesComplete: 15,
     length: "4 Seasons",
   },
   {
@@ -1799,7 +1799,7 @@ export default [
     image: TheSnoopyShow,
     isShow: true,
     episodes: 39,
-    episodesComplete: 8,
+    episodesComplete: 12,
     length: "3 Seasons",
   },
   {
@@ -2722,7 +2722,7 @@ export default [
     image: LosingAlice,
     isShow: true,
     episodes: 8,
-    episodesComplete: 1,
+    episodesComplete: 8,
     length: "1 Season",
   },
   {
@@ -2979,7 +2979,7 @@ export default [
     image: TwelveTwelveTwelve,
     isShow: true,
     episodes: 8,
-    episodesComplete: 4,
+    episodesComplete: 5,
     length: "1 Season",
   },
   {
@@ -2996,7 +2996,7 @@ export default [
     image: Nocturne,
     isShow: true,
     episodes: 10,
-    episodesComplete: 6,
+    episodesComplete: 7,
     length: "1 Season",
   },
   {
@@ -3112,7 +3112,8 @@ export default [
     title: "Fraggle Rock: A Holiday Gift",
     image: FraggleRockHolidayGift,
     isShow: false,
-    length: "Coming Soon",
+    completion: 100,
+    length: "36min",
   },
   {
     id: 323,
