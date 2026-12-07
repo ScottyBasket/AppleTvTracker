@@ -917,7 +917,7 @@ export default [
     image: Acapulco,
     isShow: true,
     episodes: 40,
-    episodesComplete: 15,
+    episodesComplete: 23,
     length: "4 Seasons",
   },
   {
