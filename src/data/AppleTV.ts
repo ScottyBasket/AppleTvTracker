@@ -312,7 +312,7 @@ import SmallProphets from "../assets/CoverArt/Apple_TV_Small_Prophets_key_art_16
 import SistersGrimm from "../assets/CoverArt/Apple_TV_The_Sisters_Grimm_key_art_16x9.png";
 import TheLastFirstWinter from "../assets/CoverArt/Apple_TV_The_Last_First_Winter_K2_key_art_16x9.png";
 import Brothers from "../assets/CoverArt/Apple_TV_Brothers_key_art_16x9.png";
-import WantedMan from "../assets/CoverArt/Apple_TV_The_Wanted_Man_Key_Art.jpg";
+import WantedMan from "../assets/CoverArt/Apple_TV_The_Wanted_Man_key_art_16x9.png";
 import AwkwafinaUnlikelyCook from "../assets/CoverArt/Apple_TV_Awkwafina_The_Unlikely_Cook_key_art_16_9.png";
 import CampSnoopy from "../assets/CoverArt/Apple_TV_Camp_Snoopy_Key_Art_16_9.webp";
 import VelvetUnderground from "../assets/CoverArt/Apple_TV_The_Velvet_Underground_key_art_16_9.webp";
@@ -383,7 +383,7 @@ export default [
     image: BadMonkey,
     isShow: true,
     episodes: 20,
-    episodesComplete: 11,
+    episodesComplete: 12,
     length: "2 Seasons",
   },
   {
@@ -392,7 +392,7 @@ export default [
     image: Stick,
     isShow: true,
     episodes: 20,
-    episodesComplete: 16,
+    episodesComplete: 17,
     length: "2 Seasons",
   },
   {
@@ -401,7 +401,7 @@ export default [
     image: WheresWanda,
     isShow: true,
     episodes: 16,
-    episodesComplete: 0,
+    episodesComplete: 4,
     length: "2 Seasons",
   },
   {
@@ -917,7 +917,7 @@ export default [
     image: Acapulco,
     isShow: true,
     episodes: 40,
-    episodesComplete: 23,
+    episodesComplete: 40,
     length: "4 Seasons",
   },
   {
@@ -1799,7 +1799,7 @@ export default [
     image: TheSnoopyShow,
     isShow: true,
     episodes: 39,
-    episodesComplete: 12,
+    episodesComplete: 16,
     length: "3 Seasons",
   },
   {
