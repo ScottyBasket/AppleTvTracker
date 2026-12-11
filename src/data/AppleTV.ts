@@ -401,7 +401,7 @@ export default [
     image: WheresWanda,
     isShow: true,
     episodes: 16,
-    episodesComplete: 4,
+    episodesComplete: 5,
     length: "2 Seasons",
   },
   {
@@ -1799,7 +1799,7 @@ export default [
     image: TheSnoopyShow,
     isShow: true,
     episodes: 39,
-    episodesComplete: 16,
+    episodesComplete: 27,
     length: "3 Seasons",
   },
   {
@@ -2979,7 +2979,7 @@ export default [
     image: TwelveTwelveTwelve,
     isShow: true,
     episodes: 8,
-    episodesComplete: 5,
+    episodesComplete: 6,
     length: "1 Season",
   },
   {
@@ -2996,7 +2996,7 @@ export default [
     image: Nocturne,
     isShow: true,
     episodes: 10,
-    episodesComplete: 7,
+    episodesComplete: 8,
     length: "1 Season",
   },
   {
@@ -3063,7 +3063,7 @@ export default [
     image: AwkwafinaUnlikelyCook,
     isShow: true,
     episodes: 8,
-    episodesComplete: 5,
+    episodesComplete: 7,
     length: "1 Season",
   },
   {
@@ -3141,7 +3141,9 @@ export default [
     id: 326,
     title: "TIMBERLAKE",
     image: Timberlake,
-    isShow: false,
-    length: "Coming Soon",
+    isShow: true,
+    episodes: 4,
+    episodesComplete: 2,
+    length: "4 Parts",
   },
 ];
