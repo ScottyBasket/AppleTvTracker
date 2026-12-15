@@ -324,6 +324,7 @@ import FleetwoodMacTheChain from "../assets/CoverArt/Apple_TV_Fleetwood_Mac_The_
 import DaysOfSnoopy from "../assets/CoverArt/Apple_TV_12_Days_of_Snoopy_key_art_16x9.png";
 import ShesFine from "../assets/CoverArt/Apple_TV_Shes_Fine_Key_Art_16_9.jpg";
 import Timberlake from "../assets/CoverArt/Apple_TV_Timberlake_Key_Art.png";
+import Bola from "../assets/CoverArt/Apple_TV_Bola_key_art.png";
 export default [
   {
     id: 1,
@@ -401,7 +402,7 @@ export default [
     image: WheresWanda,
     isShow: true,
     episodes: 16,
-    episodesComplete: 5,
+    episodesComplete: 7,
     length: "2 Seasons",
   },
   {
@@ -3145,5 +3146,12 @@ export default [
     episodes: 4,
     episodesComplete: 2,
     length: "4 Parts",
+  },
+  {
+    id: 327,
+    title: "Bola",
+    image: Bola,
+    isShow: false,
+    length: "Coming Soon",
   },
 ];
