@@ -384,7 +384,7 @@ export default [
     image: BadMonkey,
     isShow: true,
     episodes: 20,
-    episodesComplete: 12,
+    episodesComplete: 13,
     length: "2 Seasons",
   },
   {
@@ -393,7 +393,7 @@ export default [
     image: Stick,
     isShow: true,
     episodes: 20,
-    episodesComplete: 17,
+    episodesComplete: 18,
     length: "2 Seasons",
   },
   {
@@ -402,7 +402,7 @@ export default [
     image: WheresWanda,
     isShow: true,
     episodes: 16,
-    episodesComplete: 7,
+    episodesComplete: 11,
     length: "2 Seasons",
   },
   {
@@ -1800,7 +1800,7 @@ export default [
     image: TheSnoopyShow,
     isShow: true,
     episodes: 39,
-    episodesComplete: 27,
+    episodesComplete: 29,
     length: "3 Seasons",
   },
   {
