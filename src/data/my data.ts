@@ -22,6 +22,10 @@ Weigh 175
 		Move once an hour
 Make 75,000 and pay off student loans
 	Find new job
+        Make resume
+        Work on side projects
+        figure out what types of jobs I want to apply for
+        Apply to 10 jobs a week
 	or
 	Get married
 	
