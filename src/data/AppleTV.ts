@@ -402,7 +402,7 @@ export default [
     image: WheresWanda,
     isShow: true,
     episodes: 16,
-    episodesComplete: 11,
+    episodesComplete: 16,
     length: "2 Seasons",
   },
   {
@@ -1800,7 +1800,7 @@ export default [
     image: TheSnoopyShow,
     isShow: true,
     episodes: 39,
-    episodesComplete: 29,
+    episodesComplete: 33,
     length: "3 Seasons",
   },
   {
@@ -2116,7 +2116,7 @@ export default [
     image: MosquitoCoast,
     isShow: true,
     episodes: 17,
-    episodesComplete: 3,
+    episodesComplete: 5,
     length: "2 Seasons",
   },
   {
@@ -2980,7 +2980,7 @@ export default [
     image: TwelveTwelveTwelve,
     isShow: true,
     episodes: 8,
-    episodesComplete: 6,
+    episodesComplete: 7,
     length: "1 Season",
   },
   {
@@ -2997,7 +2997,7 @@ export default [
     image: Nocturne,
     isShow: true,
     episodes: 10,
-    episodesComplete: 8,
+    episodesComplete: 9,
     length: "1 Season",
   },
   {
@@ -3064,7 +3064,7 @@ export default [
     image: AwkwafinaUnlikelyCook,
     isShow: true,
     episodes: 8,
-    episodesComplete: 7,
+    episodesComplete: 8,
     length: "1 Season",
   },
   {
@@ -3144,7 +3144,7 @@ export default [
     image: Timberlake,
     isShow: true,
     episodes: 4,
-    episodesComplete: 2,
+    episodesComplete: 3,
     length: "4 Parts",
   },
   {
